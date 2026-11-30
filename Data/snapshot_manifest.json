@@ -1,0 +1,13 @@
+{
+  "source_commit": "9d081458ff52e53cf7e848f414e6e9344e4e6696",
+  "prepared_by": "A Haque (zaid)",
+  "license": "CC-BY-4.0",
+  "sha256": {
+    "banking77_train.csv": "c97fd41e68d0dda2f4314e19d374fda1e8349707688f43974d514617aec7a33b",
+    "banking77_test.csv": "bb9b6db30293f59ae5fe670cde2db9f852efd318c8957054b445d1bcbed8a0b3",
+    "banking77_categories.json": "e58114f0c41107b65df9821b4c928e9630278216ecb12f48ba2b6301c3f6d251",
+    "README.md": "8b726f0cbfcf52e4d9218bb35558e288de4dba048022bf4c5de6cee4cc96662f",
+    "LICENSE.txt": "05ab88f3f9da1d05f9c5bf0a7c45c49a9007f877dd9c237a5bf668276fe04c3b",
+    "UPSTREAM_README.md": "72d419b87d1633d0ba0200014f9a0094cdf85984d879e5add29e565195a8ebd6"
+  }
+}
