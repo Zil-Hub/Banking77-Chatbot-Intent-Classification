@@ -81,7 +81,8 @@ Official test set results:
 | Recall | 80.84% | 86.14% |
 | F1-score | 80.79% | 86.16% |
 
-The Deep Learning model achieved higher performance across all four evaluation metrics.
+The Deep Learning model achieved higher performance across all four evaluation metrics. Small variations in the results can occur between training runs because the Deep Learning model uses randomly initialised weights and
+stochastic optimisation. This can lead to slightly different model parameters and predictions. However Deep Learning always outperforms Logistic Regression on every run.
 
 ## Author
 
